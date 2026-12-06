@@ -13,13 +13,13 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            background: linear-gradient(135deg, #FFF8EF 0%, #FFEFD9 100%);
             min-height: 100vh;
             color: #333;
         }
 
         nav {
-            background: linear-gradient(135deg, #3B5998 0%, #8B6BB8 100%);
+            background: linear-gradient(135deg, #B8502F 0%, #E8794F 100%);
             padding: 20px 0;
             position: sticky;
             top: 0;
@@ -62,7 +62,7 @@
         }
 
         h1 {
-            color: #3B5998;
+            color: #B8502F;
             margin-bottom: 30px;
             text-align: center;
             font-size: 2em;
@@ -80,7 +80,7 @@
         .status.show { display: block; }
         .status.success { background: #c8e6c9; color: #2e7d32; }
         .status.error { background: #ffcdd2; color: #d32f2f; }
-        .status.loading { background: #e3f2fd; color: #1976d2; }
+        .status.loading { background: #FFF1D6; color: #B8502F; }
 
         table {
             width: 100%;
@@ -96,7 +96,7 @@
         }
 
         th {
-            background: linear-gradient(135deg, #3B5998 0%, #2E4A7A 100%);
+            background: linear-gradient(135deg, #B8502F 0%, #8F3E24 100%);
             color: white;
             font-weight: 600;
             min-width: 120px;
@@ -108,7 +108,7 @@
 
         .student-name {
             font-weight: 600;
-            color: #3B5998;
+            color: #B8502F;
             text-align: left;
             min-width: 100px;
         }
@@ -128,8 +128,8 @@
 
         input[type="number"]:focus {
             outline: none;
-            border-color: #3B5998;
-            background: #f0f8ff;
+            border-color: #B8502F;
+            background: #FFF1D6;
         }
 
         .total-cell {
@@ -145,7 +145,7 @@
         }
 
         .month-group {
-            border-right: 3px solid #3B5998;
+            border-right: 3px solid #B8502F;
         }
 
         .button-group {
@@ -176,7 +176,7 @@
         }
 
         footer {
-            background: #3B5998;
+            background: #B8502F;
             color: white;
             text-align: center;
             padding: 30px 20px;
@@ -197,10 +197,9 @@
             }
         }
     </style>
-    <!-- 공통 테마: 이 3줄을 지우면 예전 디자인으로 돌아갑니다 -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- 공통 테마: 이 줄들과 theme.css 줄을 지우면 예전 디자인으로 돌아갑니다 -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
     <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -523,12 +522,12 @@
                 <div id="notice-card-${n.id}" style="border:2px solid #ddd;border-radius:10px;padding:15px;margin-bottom:12px;background:#f9f9f9;">
                     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
                         <div style="flex:1;">
-                            <div style="font-weight:700;color:#3B5998;font-size:1.05em;margin-bottom:6px;">${n.title}</div>
+                            <div style="font-weight:700;color:#B8502F;font-size:1.05em;margin-bottom:6px;">${n.title}</div>
                             <div style="color:#555;font-size:0.9em;line-height:1.6;white-space:pre-wrap;">${n.content}</div>
                             <div style="color:#888;font-size:0.8em;margin-top:8px;">📅 ${n.date} &nbsp;|&nbsp; ✍️ ${n.author}</div>
                         </div>
                         <div style="display:flex;flex-direction:column;gap:6px;">
-                            <button onclick="openEditModal(${n.id}, ${JSON.stringify(n.title).replace(/"/g,'&quot;')}, ${JSON.stringify(n.content).replace(/"/g,'&quot;')}, '${n.author}')" style="background:#1976D2;color:white;border:none;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:0.85em;white-space:nowrap;">✏️ 수정</button>
+                            <button onclick="openEditModal(${n.id}, ${JSON.stringify(n.title).replace(/"/g,'&quot;')}, ${JSON.stringify(n.content).replace(/"/g,'&quot;')}, '${n.author}')" style="background:#B8502F;color:white;border:none;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:0.85em;white-space:nowrap;">✏️ 수정</button>
                             <button onclick="deleteNotice(${n.id})" style="background:#e53935;color:white;border:none;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:0.85em;white-space:nowrap;">🗑️ 삭제</button>
                         </div>
                     </div>
@@ -641,7 +640,7 @@
     <!-- 공지사항 수정 모달 -->
     <div id="editModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:999;align-items:center;justify-content:center;">
         <div style="background:white;border-radius:15px;padding:35px;width:90%;max-width:550px;box-shadow:0 20px 60px rgba(0,0,0,0.3);">
-            <h3 style="color:#3B5998;margin-bottom:20px;font-size:1.3em;">✏️ 공지사항 수정</h3>
+            <h3 style="color:#B8502F;margin-bottom:20px;font-size:1.3em;">✏️ 공지사항 수정</h3>
             <div style="margin-bottom:12px;">
                 <label style="display:block;color:#555;margin-bottom:5px;font-weight:600;">제목</label>
                 <input id="editTitle" type="text" style="width:100%;padding:10px 14px;border:2px solid #ddd;border-radius:8px;font-size:1em;">
@@ -655,7 +654,7 @@
                 <input id="editAuthor" type="text" style="width:100%;padding:10px 14px;border:2px solid #ddd;border-radius:8px;font-size:1em;">
             </div>
             <div style="display:flex;gap:10px;">
-                <button onclick="saveEdit()" style="flex:1;padding:12px;background:linear-gradient(135deg,#3B5998,#8B6BB8);color:white;border:none;border-radius:10px;font-size:1em;font-weight:700;cursor:pointer;">✅ 저장</button>
+                <button onclick="saveEdit()" style="flex:1;padding:12px;background:linear-gradient(135deg,#B8502F,#E8794F);color:white;border:none;border-radius:10px;font-size:1em;font-weight:700;cursor:pointer;">✅ 저장</button>
                 <button onclick="closeEditModal()" style="flex:1;padding:12px;background:#ccc;color:#333;border:none;border-radius:10px;font-size:1em;font-weight:700;cursor:pointer;">❌ 취소</button>
             </div>
         </div>
@@ -669,7 +668,7 @@
 
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-bottom:30px;">
                 <div>
-                    <h3 style="color:#3B5998;margin-bottom:15px;">✏️ 새 공지사항 작성</h3>
+                    <h3 style="color:#B8502F;margin-bottom:15px;">✏️ 새 공지사항 작성</h3>
                     <div style="margin-bottom:12px;">
                         <label style="display:block;color:#555;margin-bottom:5px;font-weight:600;">제목</label>
                         <input id="noticeTitle" type="text" placeholder="공지사항 제목을 입력하세요"
@@ -686,13 +685,13 @@
                             style="width:100%;padding:10px 14px;border:2px solid #ddd;border-radius:8px;font-size:1em;">
                     </div>
                     <button onclick="saveNotice()"
-                        style="width:100%;padding:14px;background:linear-gradient(135deg,#3B5998,#8B6BB8);color:white;border:none;border-radius:10px;font-size:1.05em;font-weight:700;cursor:pointer;">
+                        style="width:100%;padding:14px;background:linear-gradient(135deg,#B8502F,#E8794F);color:white;border:none;border-radius:10px;font-size:1.05em;font-weight:700;cursor:pointer;">
                         📤 공지사항 올리기
                     </button>
                 </div>
 
                 <div>
-                    <h3 style="color:#3B5998;margin-bottom:15px;">📋 등록된 공지사항</h3>
+                    <h3 style="color:#B8502F;margin-bottom:15px;">📋 등록된 공지사항</h3>
                     <div id="noticeListAdmin" style="max-height:400px;overflow-y:auto;"></div>
                 </div>
             </div>
