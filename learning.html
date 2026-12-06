@@ -100,6 +100,9 @@
         .student-btn.elliot { border-left: 4px solid #F57C00; }
         .student-btn.anna { border-left: 4px solid #C2185B; }
         .student-btn.moses { border-left: 4px solid #E53935; }
+        .student-btn.rael { border-left: 4px solid #00897B; }
+        .student-btn.hwiseo { border-left: 4px solid #6D4C41; }
+        .student-btn.dahyun { border-left: 4px solid #546E7A; }
 
         /* 학습자료 갤러리 */
         .gallery {
@@ -266,6 +269,9 @@
             <a href="student_elliot.html" class="student-btn elliot">Elliot</a>
             <a href="student_anna.html" class="student-btn anna">Anna</a>
             <a href="student_moses.html" class="student-btn moses">Moses</a>
+            <a href="student_rael.html" class="student-btn rael">Rael</a>
+            <a href="student_hwiseo.html" class="student-btn hwiseo">Hwiseo</a>
+            <a href="student_dahyun.html" class="student-btn dahyun">Dahyun</a>
         </div>
 
         <!-- 갤러리 -->
@@ -420,6 +426,21 @@
                     { title: 'Page 1', date: '2026-10-18', image: 'picture/moses_20261018_1.jpg' },
                     { title: 'Page 1', date: '2026-11-15', image: 'picture/moses_20261115_1.jpg' }
                 ]
+            },
+            rael: {
+                name: 'Rael',
+                worksheets: [
+                ]
+            },
+            hwiseo: {
+                name: 'Hwiseo',
+                worksheets: [
+                ]
+            },
+            dahyun: {
+                name: 'Dahyun',
+                worksheets: [
+                ]
             }
         };
 
@@ -479,4 +500,17 @@
                                     <img src="${sheet.image}" alt="${sheet.title}" style="width: 100%; height: auto; object-fit: contain; display: block;">
                                     <div class="worksheet-info">
                                         <div class="worksheet-date">${sheet.date}</div>
-                                        <di
+                                        <div class="worksheet-title">${sheet.title}</div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>`;
+                });
+
+                container.innerHTML = html;
+            }
+        }
+    </script>
+</body>
+</html>

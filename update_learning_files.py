@@ -25,7 +25,10 @@ def scan_picture_folder(picture_dir):
         'joshua': [],
         'elliot': [],
         'anna': [],
-        'moses': []
+        'moses': [],
+        'rael': [],
+        'hwiseo': [],
+        'dahyun': []
     }
 
     # 모든 이미지 파일 수집
@@ -74,7 +77,7 @@ def scan_picture_folder(picture_dir):
 
 def generate_javascript_code(student_files):
     """JavaScript 코드 생성"""
-    students_list = ['junyoung', 'yerim', 'joshua', 'elliot', 'anna', 'moses']
+    students_list = ['junyoung', 'yerim', 'joshua', 'elliot', 'anna', 'moses', 'rael', 'hwiseo', 'dahyun']
 
     js_code = "        const studentData = {\n"
 
@@ -177,7 +180,7 @@ def main():
         success_count += 1
 
     # 각 학생 페이지도 업데이트
-    students = ['junyoung', 'yerim', 'joshua', 'elliot', 'anna', 'moses']
+    students = ['junyoung', 'yerim', 'joshua', 'elliot', 'anna', 'moses', 'rael', 'hwiseo', 'dahyun']
     print("\n학생 페이지 업데이트 중...")
     for student_name in students:
         student_html = os.path.join(project_dir, f'student_{student_name}.html')

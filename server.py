@@ -439,6 +439,18 @@ def student_anna_page():
 def student_moses_page():
     return read_html_file('student_moses.html')
 
+@app.route('/student_rael.html')
+def student_rael_page():
+    return read_html_file('student_rael.html')
+
+@app.route('/student_hwiseo.html')
+def student_hwiseo_page():
+    return read_html_file('student_hwiseo.html')
+
+@app.route('/student_dahyun.html')
+def student_dahyun_page():
+    return read_html_file('student_dahyun.html')
+
 # 이미지 파일 제공
 @app.route('/picture/<filename>')
 def serve_picture(filename):

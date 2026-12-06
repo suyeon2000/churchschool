@@ -29,7 +29,10 @@ class 학습자료업로더:
             'joshua': 'Joshua',
             'elliot': 'Elliot',
             'anna': 'Anna',
-            'moses': 'Moses'
+            'moses': 'Moses',
+            'rael': 'Rael',
+            'hwiseo': 'Hwiseo',
+            'dahyun': 'Dahyun'
         }
 
         self.setup_ui()
