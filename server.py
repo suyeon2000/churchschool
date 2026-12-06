@@ -451,6 +451,11 @@ def student_hwiseo_page():
 def student_dahyun_page():
     return read_html_file('student_dahyun.html')
 
+# 공통 디자인(CSS)
+@app.route('/theme.css')
+def theme_css():
+    return send_from_directory(PROJECT_DIR, 'theme.css', mimetype='text/css')
+
 # 이미지 파일 제공
 @app.route('/picture/<filename>')
 def serve_picture(filename):

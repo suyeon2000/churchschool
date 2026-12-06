@@ -1,0 +1,197 @@
+/* ==========================================================
+   한영교회 주일학교 - 밝고 따뜻한 공통 테마
+   각 페이지의 <style> 뒤에 불러와서 색·글꼴·여백만 덮어씁니다.
+   (기능/스크립트는 건드리지 않습니다. 이 파일 링크만 지우면 예전 디자인으로 돌아갑니다.)
+   ========================================================== */
+
+:root {
+    --cream: #FFF8EF;
+    --cream-2: #FFEFD9;
+    --paper: #FFFFFF;
+    --ink: #4A3B32;
+    --ink-soft: #8A7568;
+    --line: #F1E1CC;
+    --primary: #D9643F;
+    --primary-dark: #B8502F;
+    --honey: #F4B860;
+    --honey-soft: #FFF1D6;
+    --sage: #6FA98C;
+    --shadow: 0 8px 24px rgba(140, 90, 40, 0.10);
+    --shadow-hover: 0 14px 32px rgba(140, 90, 40, 0.18);
+    --radius: 20px;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+    font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    background: linear-gradient(180deg, var(--cream) 0%, var(--cream-2) 100%) fixed;
+    color: var(--ink);
+    line-height: 1.65;
+}
+
+/* ---------- 제목 글꼴 ---------- */
+h1, h2, .header h1, .page-header h1, .profile-header h1 {
+    font-family: 'Gowun Dodum', 'Noto Sans KR', sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+}
+
+/* ---------- 상단 메뉴 ---------- */
+nav {
+    background: rgba(255, 253, 248, 0.92);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 2px 12px rgba(140, 90, 40, 0.06);
+}
+nav ul { gap: 12px; padding: 0 12px; }
+nav a {
+    color: var(--ink);
+    font-weight: 500;
+    font-size: 1.02em;
+    padding: 8px 18px;
+    border-radius: 999px;
+    display: inline-block;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+nav a:hover {
+    color: var(--primary-dark);
+    background: var(--honey-soft);
+}
+
+/* ---------- 큰 제목 영역 / 카드 ---------- */
+.header, .page-header, .profile-header, .section, .stats, .ranking-table,
+.gallery, .admin-card, .notice-card, .empty-notice, .password-box {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(241, 225, 204, 0.7);
+}
+
+.header {
+    background: linear-gradient(160deg, #FFFFFF 0%, #FFF4E2 100%);
+    padding: 56px 30px;
+}
+.header h1 { color: var(--primary-dark); font-size: 2.8em; }
+.header p { color: var(--ink-soft); }
+.header .church-icon {
+    width: 92px; height: 92px; margin: 0 auto 18px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--honey-soft);
+    border-radius: 50%;
+    font-size: 2.6em;
+}
+
+.section h2, .gallery h2 {
+    color: var(--ink);
+    border-bottom: 2px solid var(--line);
+}
+
+h1 { color: var(--primary-dark); }
+.page-header h1 { color: var(--primary-dark); }
+.page-header p { color: var(--ink-soft); }
+
+.intro-text h3 { color: var(--primary); }
+.intro-text li { color: var(--ink); }
+.intro-text li:before { color: var(--honey); }
+
+/* ---------- 학생 아이콘 / 카드 ---------- */
+/* 달란트 페이지의 학생 카드(상자형)만 */
+.stats-grid .student-card, #studentsGrid .student-card { border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid rgba(241, 225, 204, 0.7); }
+#studentsGrid .student-card:hover { box-shadow: var(--shadow-hover); }
+.student-name { color: var(--ink); }
+.student-icon, .student-avatar { box-shadow: 0 6px 16px rgba(140, 90, 40, 0.22); }
+.student-talent, .talent-count, .stat-value { color: var(--primary); }
+.student-talent-label { color: var(--ink-soft); }
+.rank { color: var(--primary-dark); }
+
+/* ---------- 기능 카드 (홈) ---------- */
+.feature-card {
+    background: linear-gradient(135deg, #E8794F 0%, #F4A860 100%);
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(217, 100, 63, 0.22);
+}
+.feature-card:hover { box-shadow: 0 14px 30px rgba(217, 100, 63, 0.32); }
+
+/* ---------- 학생 페이지 ---------- */
+.profile-header { border-top-width: 6px; }
+.profile-subtitle { color: var(--ink-soft); }
+.info-box { background: var(--cream); border-radius: 14px; }
+.info-label { color: var(--ink-soft); }
+.worksheet { background: var(--cream); border-radius: 14px; box-shadow: 0 4px 12px rgba(140, 90, 40, 0.10); }
+.worksheet-date { color: var(--ink-soft); }
+.talents-display {
+    background: linear-gradient(135deg, #FFF7E0 0%, #FFE9B8 100%);
+    border-radius: 16px;
+}
+.talent-label { color: var(--ink); }
+.empty-message, .empty-notice p, .loading { color: var(--ink-soft); }
+
+/* ---------- 비밀번호 창 ---------- */
+.password-box { box-shadow: 0 16px 50px rgba(74, 59, 50, 0.25); }
+.password-box p { color: var(--ink-soft); }
+.password-input { border: 2px solid var(--line); border-radius: 12px; background: var(--cream); }
+.password-button { border-radius: 12px; }
+
+/* ---------- 학습자료 / 달란트 ---------- */
+.student-btn { border: 2px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); }
+.student-btn:hover { border-color: var(--primary); color: var(--primary-dark); background: var(--honey-soft); }
+.student-btn.active { background: linear-gradient(135deg, #E8794F 0%, #F4A860 100%); border-color: transparent; color: #fff; }
+.gallery-info { background: var(--honey-soft); border-radius: 14px; color: var(--ink); }
+.gallery-info strong { color: var(--primary-dark); }
+.date-header { background: linear-gradient(135deg, #E8794F 0%, #F4A860 100%); border-radius: 14px; }
+.worksheet-title { color: var(--primary-dark); }
+
+thead { background: linear-gradient(135deg, #E8794F 0%, #F4A860 100%); }
+th { background: transparent; }
+.stat-item { border-bottom: 1px solid var(--line); }
+.stat-label { color: var(--ink-soft); }
+td { border-bottom: 1px solid var(--line); }
+tbody tr:hover { background: var(--cream); }
+
+/* ---------- 공지사항 ---------- */
+.notice-card { box-shadow: var(--shadow); }
+.notice-card:hover { box-shadow: var(--shadow-hover); }
+.notice-header { background: linear-gradient(135deg, #E8794F 0%, #F4A860 100%); }
+.notice-title { color: var(--primary-dark); }
+.notice-content { color: var(--ink); }
+.notice-author { color: var(--ink-soft); }
+
+/* ---------- 관리자 ---------- */
+.admin-card th { background: linear-gradient(135deg, #E8794F 0%, #F4A860 100%); }
+.admin-card th, .admin-card td { border: 1px solid var(--line); }
+.admin-card td { background: #FFFDF9; }
+.admin-card .student-name { color: var(--primary-dark); }
+.admin-card input[type="number"] { border: 2px solid var(--line); border-radius: 8px; }
+.admin-card input[type="number"]:focus { border-color: var(--primary); background: var(--honey-soft); }
+.total-cell { background: linear-gradient(135deg, #FFF7E0 0%, #FFE9B8 100%) !important; color: var(--primary-dark); }
+.initial-cell { background: #EAF4EE !important; }
+th.total-cell, th.initial-cell { color: var(--primary-dark); }
+.month-group { border-right: 3px solid var(--honey); }
+.btn-save { background: linear-gradient(135deg, #6FA98C 0%, #4F8A6E 100%); border-radius: 999px; }
+.status.loading { background: var(--honey-soft); color: var(--primary-dark); }
+
+/* ---------- 바닥글 ---------- */
+footer {
+    background: transparent;
+    color: var(--ink-soft);
+    border-top: 1px solid var(--line);
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+/* ---------- 휴대폰 ---------- */
+@media (max-width: 768px) {
+    nav a { padding: 6px 10px; font-size: 0.9em; }
+    nav ul { gap: 2px; padding: 0 6px; }
+    .container { padding: 24px 14px; }
+    .header { padding: 38px 20px; }
+    .header h1 { font-size: 2.1em; }
+    .section, .gallery, .stats, .profile-header { padding: 28px 18px; }
+    .admin-card { padding: 22px 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
